@@ -39,44 +39,44 @@
     "test": "pnpm lint && vitest run --coverage"
   },
   "dependencies": {
-    "@parcel/watcher-wasm": "^2.5.6",
+    "@parcel/watcher-wasm": "^2.6.0",
     "citty": "^0.2.2",
     "consola": "^3.4.2",
-    "crossws": "^0.4.10",
+    "crossws": "^0.4.17",
     "defu": "^6.1.7",
     "get-port-please": "^3.2.0",
     "h3": "^1.15.11",
     "http-shutdown": "^1.2.2",
     "jiti": "^2.7.0",
-    "node-forge": "^1.4.0",
+    "node-forge": "^1.6.0",
     "pathe": "^2.0.3",
-    "std-env": "^4.2.0",
+    "std-env": "^4.3.0",
     "tinyclip": "^0.1.15",
     "ufo": "^1.6.4",
     "untun": "^0.2.2",
     "uqr": "^0.1.3"
   },
   "devDependencies": {
-    "@types/node": "^26.1.1",
+    "@types/node": "^26.6.12",
     "@types/node-forge": "^1.3.14",
-    "@vitest/coverage-v8": "^4.1.10",
+    "@vitest/coverage-v8": "^4.1.12",
     "automd": "^0.4.3",
     "changelogen": "^0.6.2",
     "eslint-config-unjs": "^0.6.2",
     "ip-regex": "^5.0.0",
-    "oxfmt": "^0.59.0",
-    "oxlint": "^1.74.0",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
     "typescript": "^6.0.3",
     "unbuild": "^3.6.1",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
   },
   "peerDependencies": {
-    "@parcel/watcher": "^2.5.6"
+    "@parcel/watcher": "^2.6.0"
   },
   "peerDependenciesMeta": {
     "@parcel/watcher": {
       "optional": true
     }
   },
-  "packageManager": "pnpm@11.15.1"
+  "packageManager": "pnpm@11.29.1"
 }
